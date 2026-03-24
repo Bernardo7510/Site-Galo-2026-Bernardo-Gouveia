@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Início - Projeto Galo 2026</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Roboto',sans-serif;
+}
+
+body{
+  overflow-x:hidden;
+  overflow-y:auto;
+}
+
+/* MENU */
+nav{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.6);
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-bottom:2px solid #ffcc00;
+  z-index:1000;
+}
+
+nav h2{
+  color:#ffcc00;
+  font-family:'Orbitron', sans-serif;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+nav a{
+  text-decoration:none;
+  color:#fff;
+  transition:0.3s;
+}
+
+nav a:hover{
+  color:#ffcc00;
+}
+
+/* HOME IMAGEM DE FUNDO */
+.home{
+  width:100vw;
+  height:100vh;
+  background:url("https://atletico.com.br/wp-content/uploads/2026/03/55155524424_84a771ee3d_o-scaled-e1774128532353-1024x770.jpg") center center no-repeat;
+  background-size:cover;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.home .overlay{
+  text-align:center;
+  color:#fff;
+  background:rgba(0,0,0,0.4);
+  padding:40px 20px;
+  border-radius:10px;
+}
+
+.home .overlay h1{
+  font-family:'Orbitron', sans-serif;
+  font-size:3rem;
+  margin-bottom:15px;
+}
+
+.home .overlay p{
+  font-size:1.2rem;
+  margin-bottom:20px;
+}
+
+.home .overlay .btn{
+  display:inline-block;
+  padding:12px 25px;
+  background:#ffcc00;
+  color:#000;
+  font-weight:bold;
+  text-decoration:none;
+  border-radius:5px;
+  transition:0.3s;
+}
+
+.home .overlay .btn:hover{
+  background:#e6b800;
+}
+
+
+section{
+  padding:80px 40px;
+  text-align:center;
+}
+
+section:nth-of-type(even){
+  background:#f5f5f5;
+}
+
+section h2{
+  font-family:'Orbitron', sans-serif;
+  font-size:2rem;
+  margin-bottom:15px;
+  color:#ffcc00;
+}
+
+section p{
+  max-width:800px;
+  margin:0 auto 20px auto;
+  font-size:1rem;
+  color:#333;
+}
+
+section a{
+  text-decoration:none;
+  color:#fff;
+  background:#ffcc00;
+  padding:10px 20px;
+  border-radius:5px;
+  transition:0.3s;
+  font-weight:bold;
+}
+
+section a:hover{
+  background:#e6b800;
+  color:#000;
+}
+
+/* FOOTER */
+footer{
+  background:#222;
+  color:#fff;
+  text-align:center;
+  padding:20px 0;
+}
+
+footer a{
+  color:#ffcc00;
+  text-decoration:none;
+  margin:0 10px;
+}
+
+footer a:hover{
+  color:#fff;
+}
+</style>
+</head>
+<body>
+
+
+<nav>
+  <h2>Projeto Galo 2026</h2>
+  <ul>
+  <a href="inicio.html">INICIO</a>
+<a href="elenco.html">ELENCO</a>
+<a href="contratacoes.html">CONTRATAÇOES</a>
+<a href="arena.html">ARENA</a>
+  </ul>
+</nav>
+
+
+<div class="home">
+  <div class="overlay">
+    <h1>Bem-vindo ao Projeto Galo 2026</h1>
+    <p>Saiba tudo sobre nosso galo para 2026!</p>
+    <a href="elenco.html" class="btn">Ver Elenco</a>
+  </div>
+</div>
+
+
+<section id="elenco">
+  <h2>Nosso Elenco</h2>
+  <p>Confira os jogadores que fazem parte do nosso time e descubra suas trajetórias e conquistas.</p>
+  <a href="elenco.html">Saiba Mais</a>
+</section>
+
+<section id="contratacoes">
+  <h2>Contratações</h2>
+  <p>Fique por dentro das últimas contratações e reforços que chegam para fortalecer nosso elenco.</p>
+  <a href="contratacoes.html">Detalhes</a>
+</section>
+
+<section id="arena">
+  <h2>A Arena</h2>
+  <p>Conheça nossa casa: a arena que recebe torcedores apaixonados e eventos inesquecíveis.</p>
+  <a href="arena.html">Ver Arena</a>
+</section>
+
+
+
+
+<footer>
+  <p>&copy; 2026 Projeto Galo. Todos os direitos reservados.</p>
+  <p>
+ 
+   
+  </p>
+</footer>
+
+</body>
+</html>
